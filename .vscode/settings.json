@@ -1,0 +1,16 @@
+{
+  "luau-lsp.types.roblox": true,
+  "luau-lsp.sourcemap.enabled": true,
+  "luau-lsp.sourcemap.rojoProjectFile": "default.project.json",
+  "luau-lsp.sourcemap.autogenerate": true,
+  "luau-lsp.sourcemap.rojoPath": "C:/Users/KolawatLT/.rokit/bin/rojo.exe",
+  "luau-lsp.completion.imports.enabled": true,
+  "luau-lsp.completion.imports.suggestRequires": true,
+  "cSpell.words": [
+    "Networker",
+    "NetworkerClient",
+    "NetworkerServer",
+    "NetworkerUtils",
+    "luau"
+  ]
+}
